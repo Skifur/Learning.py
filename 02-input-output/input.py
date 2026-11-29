@@ -1,0 +1,5 @@
+print("hello there! Name please?")
+name = input("yes you! your name?: ")
+print("So your", name)
+town = input( "what town? ")
+print(name, "from", town, "welcome!")
