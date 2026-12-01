@@ -10,7 +10,7 @@ while True:
     choice = input("hoi choice an opwptiuon: ^w^")
 
     if choice == "0":
-        print("Nyaaaaaa~")
+        print("goodbye")
         break
 
     if choice in ("1", "2", "3", "4"):
@@ -27,6 +27,6 @@ while True:
             if b != 0:
                 print("reawsawlt! ", a / b)
             else:
-                print("zewro")
+                print("zero")
     else:
-        print("Unknown optiwon >:3 ")
+        print("Invalid option")
